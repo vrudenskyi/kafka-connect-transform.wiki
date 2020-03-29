@@ -1,0 +1,21 @@
+## Kafka Connect Transformations
+
+Kafka Connect Transformations Enhancements
+
+*Custom transformations*
+
+ | Transformation | Description
+ |-|-
+ | [AddHeader](docs/AddHeader) | Add record header to message
+ | RegexRules | Apply regular expressions to  message
+ | RegexRouter | Route message to a different topic based on regular expressions
+ | RegexFilter | Filter messages with regular expressions
+ | TimestampConverter | Parse/convert 'time' strings
+ | RemoveField | Remove field (for structured data)
+ | ExtractField | Extract field (for structured data)
+ | ToJson | Transforms any jackson supported format to JSON
+ | ParseSyslog | Parse syslog message
+ | KVPairParser | Configurable Key-Value pair
+ | CEF2Map | CEF format parser
+ | MapTranslate | 'Translate' one string value with another using translation map
+ | FieldToValue | Extracts 'field' from structured data and put it as message value
