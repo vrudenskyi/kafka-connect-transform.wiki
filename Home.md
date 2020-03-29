@@ -6,7 +6,7 @@ Kafka Connect Transformations Enhancements
 
  | Transformation | Description
  |-|-
- | [AddHeader](docs/AddHeader) | Add record header to message
+ | [AddHeader](AddHeader) | Add record header to message
  | RegexRules | Apply regular expressions to  message
  | RegexRouter | Route message to a different topic based on regular expressions
  | RegexFilter | Filter messages with regular expressions
