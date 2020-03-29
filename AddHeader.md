@@ -1,5 +1,4 @@
-## AddHeader
-Add header(s) to a kafka message.
+Transformation adds header(s) to a kafka message.
 
     com.mckesson.kafka.connect.transform.AddHeader
 #### Configuration Options
