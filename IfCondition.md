@@ -1,6 +1,6 @@
 
-Common component within multiply transformations
-Allows to define a condition and check before applying a transformation.  
+Common component used in multiply transformations.
+Allows to define a condition to check before applying a transformation.  
 
 #### Configuration Options
 
