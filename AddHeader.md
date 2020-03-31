@@ -10,5 +10,11 @@ Transformation adds header(s) to a kafka message.
 |names|same as name to add same value to several headers at once| list| | coma separated list |
 
 #### Examples
-` TBD `
+```
+#add header with name 'data.source' and value 'mySource'
+transforms=add_src_hdr
+transforms.add_src_hdr.type=com.mckesson.kafka.connect.transform.AddHeader
+transforms.add_src_hdr.value=mySource
+transforms.add_src_hdr.names=data.source
+```
 
