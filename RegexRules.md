@@ -25,8 +25,8 @@ Replace string using the configured regular expression and replacement string. I
 
 
 #### Examples
+##### data mask example
 ```
-#data mask example
 transforms=data_mask
 transforms.data_mask.type=com.mckesson.kafka.connect.transform.RegexRules
 transforms.data_mask.applyTo=VALUE
@@ -38,5 +38,18 @@ transforms.data_mask.rules.cc16.replacement=XXXX$1XXXX$2XXXX$3XXXX
 
 transforms.data_mask.rules.ssnus.find=\b[0-9]{3}([\s-])[0-9]{2}([\s-])[0-9]{4}\b
 transforms.data_mask.rules.ssnus.replacement=SSS$1SS$2SSSS
+```
 
+##### extract and add 
+record contains header `source.url = https://acme.com/1/2/3`
+need to extract host to header `source.host`
+
+```
+transforms=extract_host
+transforms.extract_host.type=com.mckesson.kafka.connect.transform.RegexRules
+transforms.extract_host.applyTo=HEADER.source.host
+transforms.extract_host.applyToValue=${HEADER.source.url}
+transforms.extract_host.rules=host
+transforms.extract_host.rules.host.find=^https:\/\/(.*)\/.*
+transforms.extract_host.rules.host.replacement=$1
 ```
