@@ -8,8 +8,8 @@ Kafka Connect Transformations Enhancements
  |-|-
  | [AddHeader](AddHeader) | Add record header to message
  | [RegexRules](RegexRules) | Apply regular expressions to  message
- | RegexRouter | Route message to a different topic based on regular expressions
- | RegexFilter | Filter messages with regular expressions
+ | [RegexRouter](RegexRouter) | Route message to a different topic based on regular expressions
+ | [RegexFilter](RegexFilter) | Filter messages with regular expressions
  | TimestampConverter | Parse/convert 'time' strings
  | RemoveField | Remove field (for structured data)
  | ExtractField | Extract field (for structured data)
