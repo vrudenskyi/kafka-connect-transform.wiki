@@ -10,7 +10,7 @@ filterType| **drop** - drop event if any condition matches, keep otherwise <br/>
 ##### Advanced configuration Options
 |Name|Description|Type|Default|Notes
 |--|--|--|--|--|
-|applyToValue|custom string data conditions will be applied to |string| string value from **applyTo** keyword.| if defined rules will be applied to the value. [Expressions](Expressions) supported.
+|applyToValue|custom string data conditions will be applied to |string| | if defined conditions will be applied to the value. [Expressions](Expressions) supported.
 |applyToField| string data for regexp will be extracted from a part of a structured message| string || 
 
 
