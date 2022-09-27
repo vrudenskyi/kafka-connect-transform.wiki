@@ -15,6 +15,6 @@ if_mode| defines how to check condition| string | find |find, match, eq, contain
 >TBD
 
 #### Tech details
-see `com.mckesson.kafka.connect.transform.IfRegex`
+see `com.vrudenskyi.kafka.connect.transform.IfRegex`
 
 
