@@ -1,6 +1,6 @@
 Transformation allows keep or drop messages using regular expression rules
 
-    com.mckesson.kafka.connect.transform.RegexFilter
+    com.vrudenskyi.kafka.connect.transform.RegexFilter
 #### Configuration Options
 |Name|Description|Type|Default|Notes
 |--|--|--|--|--|
