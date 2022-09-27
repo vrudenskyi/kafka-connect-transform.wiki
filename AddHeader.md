@@ -1,6 +1,6 @@
 Transformation adds header(s) to a kafka message.
 
-    com.mckesson.kafka.connect.transform.AddHeader
+    com.vrudenskyi.kafka.connect.transform.AddHeader
 #### Configuration Options
 |Name|Description|Type|Default|Notes
 |--|--|--|--|--|
@@ -14,7 +14,7 @@ Transformation adds header(s) to a kafka message.
 create header `data.source` and value `mySource`
 ```
 transforms=add_src_hdr
-transforms.add_src_hdr.type=com.mckesson.kafka.connect.transform.AddHeader
+transforms.add_src_hdr.type=com.vrudenskyi.kafka.connect.transform.AddHeader
 transforms.add_src_hdr.value=mySource
 transforms.add_src_hdr.names=data.source
 ```
