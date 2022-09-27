@@ -21,6 +21,6 @@ The keywords can be used in configuration strings  that support expressions.  To
 
 #### Tech details
 for implementation details see  
-`com.mckesson.kafka.connect.utils.ELUtils`
+`com.vrudenskyi.kafka.connect.utils.ELUtils`
 
 
