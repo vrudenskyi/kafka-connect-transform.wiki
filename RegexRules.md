@@ -1,6 +1,6 @@
 Transform kafka message using regexp.
 
-    com.mckesson.kafka.connect.transform.RegexRules
+    com.vrudenskyi.kafka.connect.transform.RegexRules
 #### Configuration Options
 |Name|Description|Type|Default|Notes
 |--|--|--|--|--|
@@ -18,7 +18,7 @@ Transform kafka message using regexp.
 ##### data mask example
 ```
 transforms=data_mask
-transforms.data_mask.type=com.mckesson.kafka.connect.transform.RegexRules
+transforms.data_mask.type=com.vrudenskyi.kafka.connect.transform.RegexRules
 transforms.data_mask.applyTo=VALUE
 
 transforms.data_mask.rules=cc16,ssnus
@@ -36,7 +36,7 @@ need to extract host to header `source.host`
 
 ```
 transforms=extract_host
-transforms.extract_host.type=com.mckesson.kafka.connect.transform.RegexRules
+transforms.extract_host.type=com.vrudenskyi.kafka.connect.transform.RegexRules
 transforms.extract_host.applyTo=HEADER.source.host
 transforms.extract_host.applyToValue=${HEADER.source.url}
 transforms.extract_host.rules=host
