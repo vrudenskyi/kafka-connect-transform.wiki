@@ -1,6 +1,6 @@
 Transformation allows to 'translate' one string with another using translation map.
 
-    com.mckesson.kafka.connect.transform.MapTranslate
+    com.vrudenskyi.kafka.connect.transform.MapTranslate
 
 
 #### Configuration Options
@@ -32,7 +32,7 @@ for all other IPs => `sourcetype = default_group`
 
 ```
 transforms = translate
-transforms.translate.type=com.mckesson.kafka.connect.transform.MapTranslate
+transforms.translate.type=com.vrudenskyi.kafka.connect.transform.MapTranslate
 transforms.translate.applyTo=HEADER.sourcetype
 transforms.translate.applyToValue=${HEADER.remoteAddress}
 transforms.translate.fallbackKey=default_group
