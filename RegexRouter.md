@@ -1,7 +1,7 @@
 Update the record’s topic using the configured regular expression rules.
 similar to [https://docs.confluent.io/current/connect/transforms/regexrouter.html](https://docs.confluent.io/current/connect/transforms/regexrouter.html)
 
-    com.mckesson.kafka.connect.transform.RegexRouter
+    com.vrudenskyi.kafka.connect.transform.RegexRouter
 #### Configuration Options
 |Name|Description|Type|Default|Notes
 |--|--|--|--|--|
@@ -18,7 +18,7 @@ similar to [https://docs.confluent.io/current/connect/transforms/regexrouter.htm
 ##### route messages using 'remoteAddress' header value
 ```
 transforms=router
-transforms.router.type=com.mckesson.kafka.connect.transform.RegexRouter
+transforms.router.type=com.vrudenskyi.kafka.connect.transform.RegexRouter
 transforms.router.applyTo=HEADER.remoteAddress
 transforms.router.rules=t1,t2
 transforms.router.rules.t1.if=.*\b(10\.0\.0\.1|10\.0\.0\.11)\b.*
